@@ -1,0 +1,22 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Test output
+test-results/
+reports/
+
+# Secrets and saved sessions
+.env
+.env.*
+!.env.example
+.auth/
+
+# Tools, editors and OS
+.playwright-mcp/
+.idea/
+.vscode/
+.DS_Store
